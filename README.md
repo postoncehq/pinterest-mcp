@@ -4,7 +4,7 @@
 
 Pinterest MCP server for Claude, ChatGPT, Cursor and Codex. Your AI agent can write, publish and schedule Pinterest pins, carousels and video pins, with a title, description, board and destination link, through Pinterest's official API. There's no scraping, no browser automation and no Pinterest developer app to set up.
 
-It runs on [PostOnce](https://postonce.to)'s hosted MCP server and comes with Pinterest skills, so your agent writes keyword-led pins, makes 1000×1500 pin images and turns one blog post into a month of fresh pins.
+It runs on [PostOnce](https://postonce.to?utm_source=github&utm_campaign=pinterest-mcp)'s hosted MCP server and comes with Pinterest skills, so your agent writes keyword-led pins, makes 1000×1500 pin images and turns one blog post into a month of fresh pins.
 
 ```
 You:    Make pins for my sourdough starter guide and spread them over the next
@@ -14,7 +14,7 @@ Claude: Used the pinterest-blog-to-pins skill. Here are 6 pins, each with its ow
         PostOnce for Mon and Thu at 8:00 PM on your "Sourdough Baking" board.
 ```
 
-Full setup guide with examples: [postonce.to/mcp/pinterest](https://postonce.to/mcp/pinterest)
+Full setup guide with examples: [postonce.to/mcp/pinterest](https://postonce.to/mcp/pinterest?utm_source=github&utm_campaign=pinterest-mcp)
 
 ## What you can do
 
@@ -34,7 +34,7 @@ Every pin needs an image or a video; text-only pins aren't possible. Not support
 
 ## Setup (about a minute)
 
-You need a [PostOnce account](https://postonce.to) (free for 7 days, no card) with your Pinterest account connected.
+You need a [PostOnce account](https://postonce.to?utm_source=github&utm_campaign=pinterest-mcp) (free for 7 days, no card) with your Pinterest account connected.
 
 **Claude (claude.ai and desktop) and ChatGPT:** add a custom connector with the URL below and sign in with PostOnce. No API key.
 
@@ -42,7 +42,7 @@ You need a [PostOnce account](https://postonce.to) (free for 7 days, no card) wi
 https://postonce.to/mcp
 ```
 
-Step-by-step: [Claude](https://postonce.to/integrations/claude) · [ChatGPT](https://postonce.to/integrations/chatgpt)
+Step-by-step: [Claude](https://postonce.to/integrations/claude?utm_source=github&utm_campaign=pinterest-mcp) · [ChatGPT](https://postonce.to/integrations/chatgpt?utm_source=github&utm_campaign=pinterest-mcp)
 
 **Claude Code:** install the plugin. It adds the MCP connection and the skills together, and the first time it connects your browser opens to sign in with PostOnce. No API key.
 
@@ -56,7 +56,7 @@ claude plugin marketplace add postoncehq/plugins
 claude plugin install pinterest-mcp@postoncehq
 ```
 
-Step-by-step: [Claude Code](https://postonce.to/integrations/claude-code) · [Codex](https://postonce.to/integrations/codex) · [Cursor](https://postonce.to/integrations/cursor)
+Step-by-step: [Claude Code](https://postonce.to/integrations/claude-code?utm_source=github&utm_campaign=pinterest-mcp) · [Codex](https://postonce.to/integrations/codex?utm_source=github&utm_campaign=pinterest-mcp) · [Cursor](https://postonce.to/integrations/cursor?utm_source=github&utm_campaign=pinterest-mcp)
 
 **Any other MCP client:** point it at `https://postonce.to/mcp` (Streamable HTTP) and sign in with PostOnce when it asks. Clients without OAuth can send the header `Authorization: Bearer <your PostOnce API key>` instead (API keys are in [PostOnce preferences](https://postonce.to/dashboard/preferences) and need a paid plan).
 
@@ -93,7 +93,7 @@ Yes. Set `link` in `platform_options` to any http or https URL. The link is opti
 No. PostOnce holds the Pinterest API access; you just connect your account.
 
 **Is it free?**
-The skills and this repo are free and MIT-licensed. Publishing runs through a PostOnce account, which you can try free for 7 days without entering a card. After that, see [pricing](https://postonce.to/pricing).
+The skills and this repo are free and MIT-licensed. Publishing runs through a PostOnce account, which you can try free for 7 days without entering a card. After that, see [pricing](https://postonce.to/pricing?utm_source=github&utm_campaign=pinterest-mcp).
 
 ## Data and privacy
 
