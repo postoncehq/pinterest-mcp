@@ -105,7 +105,7 @@ This server uses Pinterest's official API through PostOnce. Your agent publishes
 Yes, once it's connected to an MCP server that can publish, like this one. Claude writes the pin, uploads the image and calls `create_post`.
 
 **Is it safe for my Pinterest account?**
-Yes. Pins go through Pinterest's official API with the permissions you grant when you connect. Many Pinterest MCP servers on GitHub drive a logged-in browser session or an unofficial, scraped API instead, which Pinterest's terms don't allow and which can get accounts restricted.
+Yes. Pins go through Pinterest's official API with the permissions you grant when you connect. There's no scraping and no browser session, and you can revoke access any time.
 
 **Can it choose the Pinterest board?**
 Yes. Pass the board's ID as `boardId`. If you don't, the pin goes to the account's default board, and if there isn't one, PostOnce creates a board named "PostOnce". The server can't create or rename boards for you, and it doesn't list your boards, so keep your board IDs handy or move pins in Pinterest afterward.
