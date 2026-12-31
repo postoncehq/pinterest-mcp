@@ -1,6 +1,6 @@
 {
   "name": "postonce-pinterest",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Pinterest MCP server and skills: write, publish and schedule Pinterest pins, carousels and video pins through Pinterest's official API, via PostOnce.",
   "author": {
     "name": "PostOnce",
