@@ -1,6 +1,6 @@
 {
-  "name": "pinterest-mcp",
-  "version": "0.1.0",
+  "name": "postonce-pinterest",
+  "version": "0.1.1",
   "description": "Pinterest MCP server and skills: write, publish and schedule Pinterest pins, carousels and video pins through Pinterest's official API, via PostOnce.",
   "author": {
     "name": "PostOnce",
@@ -17,7 +17,7 @@
     "postonce"
   ],
   "icon": "./.claude-plugin/icon.png",
-  "displayName": "Pinterest MCP",
+  "displayName": "PostOnce for Pinterest",
   "privacyPolicyUrl": "https://postonce.to/privacy-policy",
   "termsOfServiceUrl": "https://postonce.to/tos",
   "supportUrl": "https://postonce.to/contact",
